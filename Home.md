@@ -4,5 +4,5 @@ AshBox-MediaServer wiki!
 
 
 ## SAMBA (windows file sharing)
-setup
-map windows user to Samba User
+- setup
+- [Samba-map-the-Windows-user-to-the-local-Linux-user](Samba map the Windows user to the local Linux user)
