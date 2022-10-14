@@ -2,6 +2,9 @@ AshBox-MediaServer wiki!
 
 ## Initial Setup
 
+## File System
+
+## Docker
 
 ## SAMBA (windows file sharing)
 - setup
