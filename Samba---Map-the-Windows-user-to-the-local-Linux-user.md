@@ -1,4 +1,3 @@
-# Map the Windows user to the local Linux user 
 this is useful for Win10 users who log into their systems with a Microsoft account.   
 
 * Create a file at /etc/samba/smbusers  
