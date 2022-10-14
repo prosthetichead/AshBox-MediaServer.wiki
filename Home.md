@@ -6,6 +6,6 @@ AshBox-MediaServer wiki!
 
 ## Docker
 
-## SAMBA (windows file sharing)
+## SAMBA (File Sharing)
 - setup
 - [Samba map the Windows user to the local Linux user](Samba-map-the-Windows-user-to-the-local-Linux-user)
