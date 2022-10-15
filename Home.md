@@ -3,6 +3,7 @@ AshBox-MediaServer wiki!
 ## Initial Setup
 
 ## File System
+- [Directory structure of storage mount](Directory-structure-of-storage-mount)
 - [Take Ownership of a path recursively](Take-Ownership-of-a-path-recursively)
 
 ## Docker
