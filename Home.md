@@ -7,6 +7,7 @@ AshBox-MediaServer wiki!
 - [Format new hard drive](Format-new-hard-drive)
 - [Directory structure of storage mount](Directory-structure-of-storage-mount)
 - [Take Ownership of a path recursively](Take-Ownership-of-a-path-recursively)
+- [Repair a drive](Repair-a-drive)
 
 ## Docker
 
