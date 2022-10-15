@@ -1,7 +1,7 @@
 List all drives in a system with
-'''
+```
 ls /dev/disk/by-id
-'''
+```
 
 display information about the drive id using (replace the drive ID with one in your list)
 ```
