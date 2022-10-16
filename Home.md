@@ -11,6 +11,9 @@ AshBox-MediaServer wiki!
 
 ## Docker
 
+## qbittorrent
+- [MergeFS and qbittorrent (torrents-all-error)](MergeFS-and-qbittorrent-(torrents-all-error))
+
 ## SAMBA (File Sharing)
 - setup
 - [Samba map the Windows user to the local Linux user](Samba-map-the-Windows-user-to-the-local-Linux-user)
