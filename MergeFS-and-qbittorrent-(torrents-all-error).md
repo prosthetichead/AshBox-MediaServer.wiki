@@ -1,4 +1,4 @@
-the Fstab file for merge FS must include these options for qbittorrent to work with mergeFS
+the /etc/fstab file for merge FS must include these options for qbittorrent to work with mergeFS
 else all your torrents will error.
 
 
