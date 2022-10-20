@@ -2,16 +2,21 @@ location
 ```
 ~ /organizr-auth/(.*)
 ```
-
 Forward Hostname / IP
 ```
 10.1.1.26/api/v2/auth/$1
 ```
-
 Port
 ```
 82
 ```
+In the cog advanced area add
+```
+proxy_pass_request_body off;
+proxy_set_header Content-Length "";
+```
+
+
 
 if the service uses an API create a second location
 point this at /api and the api end point on the local server (eg. 10.1.1.26/api) and set the local port
