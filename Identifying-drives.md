@@ -1,4 +1,9 @@
-List all drives in a system with
+to list all drives by dev/   (do not use this to mount only to help workout the ID)
+```
+lsblk -p | grep "disk\|part"
+```
+
+List all drives by ID in a system with 
 ```
 ls /dev/disk/by-id
 ```
